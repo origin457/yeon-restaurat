@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연식당 Yeon Restaurat | 일산 탄현동 퓨전 레스토랑</title>
+<meta name="description" content="현산초 앞 연식당. 스테이크 크림 파스타부터 양지 쌀국수까지 메뉴와 가격, 영업시간, 주차 안내를 확인하세요.">
+<meta name="theme-color" content="#80291e">
+<meta property="og:title" content="연식당 · Yeon Restaurat">
+<meta property="og:description" content="일산 탄현동에서 만나는 한 끼. 메뉴를 고르고, 방문을 계획해 보세요.">
+<meta property="og:image" content="https://parkjuhybe.github.io/yeon-restaurat/assets/cover.jpg">
+<link rel="icon" href="assets/mark.webp">
+<link rel="preload" as="font" href="fonts/title.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="menu.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.6" r=".6" fill="currentColor"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M4.7 3h3l2 5-2.4 2.2c1.5 3.3 3.4 5.2 6.6 6.5l2.1-2.4 5 2v3c0 1.1-.9 2-2 2C10.8 21 3 13.2 2.7 5q0-2 2-2Z"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="sprig" viewBox="0 0 300 220">
+<path d="M-5 207Q78 82 279 45M64 136Q110 117 156 128T250 126M94 115Q133 86 169 10M153 83Q192 73 262 93M31 168Q61 115 64 45"/>
+<path id="leaf" d="M0 0Q23-27 78-17Q59-4 0 0ZM0 0Q34-15 68-16"/>
+<use href="#leaf" x="0" y="0" transform="translate(53 114) rotate(-104)"/><use href="#leaf" transform="translate(60 92) rotate(-58) scale(.8)"/><use href="#leaf" transform="translate(120 90) rotate(-88)"/><use href="#leaf" transform="translate(141 60) rotate(-37) scale(.8)"/><use href="#leaf" transform="translate(209 63) rotate(-29)"/><use href="#leaf" transform="translate(218 81) rotate(37)"/><use href="#leaf" transform="translate(143 125) rotate(40)"/><use href="#leaf" transform="translate(172 130) rotate(-3)"/><use href="#leaf" transform="translate(96 126) rotate(68)"/><use href="#leaf" transform="translate(45 155) rotate(30) scale(.65)"/>
+<circle cx="83" cy="100" r="8"/><circle cx="94" cy="89" r="7"/><circle cx="196" cy="93" r="8"/><circle cx="214" cy="101" r="8"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="연식당 홈"><img src="assets/mark.webp" alt=""><img src="assets/word.webp" alt="연식당"></a>
+<nav id="nav"><a href="#menu">메뉴</a><a href="#story">연식당 이야기</a><a href="#visit">오시는 길</a></nav>
+<div class="actions"><a class="social" href="https://www.instagram.com/yeon_restaurat_/" target="_blank" rel="noopener" aria-label="연식당 인스타그램"><svg><use href="#ig"/></svg></a>
+<button class="basket" aria-label="담은 메뉴"><svg><use href="#bag"/></svg><b id="count" hidden></b></button>
+<a class="pill dark phone" href="tel:0319193222"><svg><use href="#tel"/></svg>전화 예약</a>
+<button id="hamb" aria-label="탐색 메뉴" aria-controls="nav" aria-expanded="false"><i></i><i></i></button></div>
+</div></header>
+<main id="top">
+<section class="hero" aria-label="대표 메뉴 슬라이드">
+<svg class="sprig"><use href="#sprig"/></svg>
+<div class="wrap stage">
+<div class="intro">
+<div class="eyebrow">YEON RESTAURAT</div>
+<h1>한 끼의 가치를<br>강구하다<span class="seal">娟</span></h1>
+<p>파스타부터 쌀국수까지, 취향이 다른 우리도<br>한 테이블에 모이는 탄현동 퓨전 레스토랑.</p>
+<div class="heroBtns"><a class="pill light" href="#menu">메뉴 둘러보기<svg><use href="#arr"/></svg></a>
+<button class="play"><span>▶</span>영상 보기</button></div>
+</div>
+<div class="tabletop">
+<div class="side one"><img src="assets/5.webp" alt=""></div>
+<div class="side two"><img src="assets/6.webp" alt=""></div>
+<div class="orbit"></div>
+<div class="dish"><img id="feature" src="assets/10.webp" alt="스테이크 크림 파스타" fetchpriority="high"></div>
+<div class="note"><span id="dishname" aria-live="polite">스테이크 크림 파스타</span><svg viewBox="0 0 110 60"><path d="M3 49q30 12 64-4T98 6m-13 15L98 5l8 20"/></svg></div>
+</div>
+<div class="pager"><button aria-label="이전 메뉴" id="prev"><svg><use href="#arr"/></svg></button><span id="num">01</span><i><b></b></i><span>04</span><button aria-label="다음 메뉴" id="next"><svg><use href="#arr"/></svg></button></div>
+</div></section>
+<section id="menu" class="wrap section">
+<div class="heading"><div><div class="eyebrow">OUR MENU</div><h2>연식당 메뉴</h2></div>
+<button class="outline pill basket"><svg><use href="#bag"/></svg>담은 메뉴 <span id="qty">0</span></button></div>
+<div class="filters" aria-label="메뉴 종류"></div>
+<div id="cards"></div>
+<p class="muted">표시된 가격과 판매 여부는 매장 사정에 따라 달라질 수 있습니다.</p>
+</section>
+<section id="story"><div class="wrap story section">
+<button class="cinema play" aria-label="연식당 소개 영상 재생"><img src="assets/cover.jpg" alt="연식당 메뉴 영상" loading="lazy"><span>▶</span></button>
+<div><div class="eyebrow">OUR STORY</div><h2>연식당 이야기</h2>
+<p>간판에 적힌 영문 이름을 찬찬히 읽어 보세요. Restaurant에서 N을 하나 뺀 <em>Restaurat</em>입니다.</p>
+<p>철자 하나에 작은 변화를 줬듯이, 식탁 위에서도 익숙한 조합을 조금씩 바꿔 봅니다. 바삭한 돈까스에 레몬 드레싱을 곁들이고, 크림 파스타에는 불에 구운 부채살을 올립니다.</p>
+<a class="textlink" href="https://www.instagram.com/yeon_restaurat_/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>인스타그램에서 소식 보기 ↗</a></div>
+</div></section>
+<section class="wrap section visit" id="visit">
+<div><div class="eyebrow">VISIT US</div><h2>오시는 길</h2>
+<a class="notice" hidden href="https://www.instagram.com/yeon_restaurat_/p/DhSG7cOoOGa/" target="_blank" rel="noopener">12월 31일(목) 휴무 · 1월 1일(금) 정상 영업 ↗</a>
+<dl>
+<dt>위치</dt><dd><span id="addr">경기 고양시 일산서구 현중로26번길 45-1 1층</span> <button id="copy">복사</button><br>현산초등학교 앞, 탄현1동 행정복지센터에서 도보 5분</dd>
+<dt>영업시간</dt><dd>매일 11:00 – 21:00<br>브레이크 타임 15:00 – 17:00<br>마지막 주문 20:00</dd>
+<dt>이용 안내</dt><dd>단체석 최대 12인 · 예약 · 포장 · 유아 의자 · 무선 인터넷</dd>
+<dt>주차</dt><dd>매장 앞 무료 주차, 만차 시 인근 공영주차장 이용</dd>
+</dl>
+<div class="contact"><a class="pill dark" href="https://naver.me/GbADvg15" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>네이버 지도</a><a class="pill outline" href="tel:0319193222"><svg><use href="#tel"/></svg>031-919-3222</a></div></div>
+<img src="assets/2.webp" alt="연식당 간판과 출입구" loading="lazy"></section>
+</main>
+<footer><div class="wrap"><span>© YEON RESTAURAT</span><a href="#top">맨 위로 ↑</a></div></footer>
+<dialog id="movie" aria-label="연식당 소개 영상"><button class="close" aria-label="닫기"><svg><use href="#x"/></svg></button><video playsinline controls muted preload="none" poster="assets/cover.jpg" src="assets/yeon.mp4"></video></dialog>
+<dialog id="tray" aria-labelledby="trayTitle"><button class="close" aria-label="닫기"><svg><use href="#x"/></svg></button>
+<h2 id="trayTitle">담은 메뉴</h2><div id="lines"></div>
+<div class="total">예상 금액<strong id="sum"></strong></div>
+<p>담은 메뉴와 수량은 이 기기에만 저장됩니다. 실제 주문 및 예약은 매장으로 전화해 주세요.</p>
+<div class="contact"><button class="outline pill close">메뉴 보기</button><a class="pill dark" href="tel:0319193222"><svg><use href="#tel"/></svg>전화 문의</a></div></dialog>
+<div role="status" id="toast"></div>
+</body></html>
